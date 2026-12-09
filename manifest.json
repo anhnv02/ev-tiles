@@ -1,0 +1,163 @@
+{
+ "version": 1,
+ "buildId": "20261208",
+ "source": "vietnam.pmtiles",
+ "files": [
+  {
+   "name": "base.pmtiles",
+   "minzoom": 0,
+   "maxzoom": 10,
+   "bounds": [
+    100,
+    5,
+    119.5,
+    25
+   ],
+   "bytes": 13244459
+  },
+  {
+   "name": "detail-1.pmtiles",
+   "minzoom": 11,
+   "maxzoom": 15,
+   "bounds": [
+    102.0692,
+    19.1366,
+    104.0731,
+    23.4155
+   ],
+   "bytes": 32043613
+  },
+  {
+   "name": "detail-2.pmtiles",
+   "minzoom": 11,
+   "maxzoom": 15,
+   "bounds": [
+    104.0731,
+    21.276,
+    106.0769,
+    23.4155
+   ],
+   "bytes": 76377805
+  },
+  {
+   "name": "detail-3.pmtiles",
+   "minzoom": 11,
+   "maxzoom": 15,
+   "bounds": [
+    106.0769,
+    19.1366,
+    110.0846,
+    23.4155
+   ],
+   "bytes": 57475223
+  },
+  {
+   "name": "detail-4.pmtiles",
+   "minzoom": 11,
+   "maxzoom": 15,
+   "bounds": [
+    110.0846,
+    14.8577,
+    118.1,
+    23.4155
+   ],
+   "bytes": 65866
+  },
+  {
+   "name": "detail-5.pmtiles",
+   "minzoom": 11,
+   "maxzoom": 15,
+   "bounds": [
+    104.0731,
+    19.1366,
+    106.0769,
+    21.276
+   ],
+   "bytes": 74511725
+  },
+  {
+   "name": "detail-6.pmtiles",
+   "minzoom": 11,
+   "maxzoom": 15,
+   "bounds": [
+    102.0692,
+    14.8577,
+    110.0846,
+    19.1366
+   ],
+   "bytes": 75759269
+  },
+  {
+   "name": "detail-7.pmtiles",
+   "minzoom": 11,
+   "maxzoom": 15,
+   "bounds": [
+    102.0692,
+    10.5789,
+    106.0769,
+    14.8577
+   ],
+   "bytes": 6592066
+  },
+  {
+   "name": "detail-8.pmtiles",
+   "minzoom": 11,
+   "maxzoom": 15,
+   "bounds": [
+    106.0769,
+    12.7183,
+    110.0846,
+    14.8577
+   ],
+   "bytes": 41588234
+  },
+  {
+   "name": "detail-9.pmtiles",
+   "minzoom": 11,
+   "maxzoom": 15,
+   "bounds": [
+    110.0846,
+    6.3,
+    118.1,
+    14.8577
+   ],
+   "bytes": 298532
+  },
+  {
+   "name": "detail-10.pmtiles",
+   "minzoom": 11,
+   "maxzoom": 15,
+   "bounds": [
+    106.0769,
+    10.5789,
+    108.0808,
+    12.7183
+   ],
+   "bytes": 66185371
+  },
+  {
+   "name": "detail-11.pmtiles",
+   "minzoom": 11,
+   "maxzoom": 15,
+   "bounds": [
+    108.0808,
+    10.5789,
+    110.0846,
+    12.7183
+   ],
+   "bytes": 23704981
+  },
+  {
+   "name": "detail-12.pmtiles",
+   "minzoom": 11,
+   "maxzoom": 15,
+   "bounds": [
+    102.0692,
+    6.3,
+    110.0846,
+    10.5789
+   ],
+   "bytes": 58402002
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "buildId": "2026-11-18.0",
+ "source": "overture 2026-11-18.0",
+ "files": [
+  {
+   "name": "places.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    102.1919,
+    8.6008,
+    109.4292,
+    23.3921
+   ],
+   "bytes": 11938686
+  }
+ ]
+}
