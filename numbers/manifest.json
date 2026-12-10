@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "buildId": "2026-12-10",
+ "source": "overture 2026-12-10",
+ "files": [
+  {
+   "name": "numbers.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    102.8069,
+    8.7586,
+    109.4055,
+    23.2807
+   ],
+   "bytes": 4541410
+  }
+ ]
+}
